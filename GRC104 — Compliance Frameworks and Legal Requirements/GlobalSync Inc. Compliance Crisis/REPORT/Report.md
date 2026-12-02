@@ -1,4 +1,4 @@
-## Final Assessment Documents
+
 
 The complete assessment is available in the deliverables folder.
 
@@ -17,6 +17,11 @@ The complete assessment is available in the deliverables folder.
 **Assessment Date:** 2 December 2026\
 **Report Classification:** Confidential – Academic Case Study\
 **Report Status:** Final Assessment
+
+The complete assessment is available in the deliverables folder.
+
+- [Download the Word Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.docx)
+- [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
 
 # **TABLE OF CONTENTS**
 
