@@ -1,56 +1,51 @@
+## Final Assessment Documents
 
----
+The complete assessment is available in the deliverables folder.
 
-# FILE 2: report.md
+- [Download the Word Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.docx)
+- [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
 
-Copy everything inside this code block into a file named `report.md`.
+  # **GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT**
 
-```markdown
-# GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT
+## **Comprehensive Governance, Risk, Compliance and Internal Audit Report**
 
-## Comprehensive Governance, Risk, Compliance and Internal Audit Report
-
-**Course:** GRC104 – Governance, Risk and Compliance  
-**Case Study:** The GlobalSync Inc. Compliance Crisis  
-**Prepared By:** Chief Compliance Officer (Scenario Role)  
-**Organisation:** GlobalSync Inc.  
-**Headquarters:** California, United States  
-**Assessment Date:** 2 December 2026  
-**Report Classification:** Confidential – Academic Case Study  
+**Course:** GRC104 – Governance, Risk and Compliance\
+**Case Study:** The GlobalSync Inc. Compliance Crisis\
+**Prepared By:** Chief Compliance Officer (Scenario Role)\
+**Organisation:** GlobalSync Inc.\
+**Headquarters:** California, United States\
+**Assessment Date:** 2 December 2026\
+**Report Classification:** Confidential – Academic Case Study\
 **Report Status:** Final Assessment
 
----
+# **TABLE OF CONTENTS**
 
-# TABLE OF CONTENTS
-
-1. [Executive Summary](#executive-summary)
-2. [Introduction and Assessment Approach](#1-introduction-and-assessment-approach)
+1. Executive Summary
+2. Introduction and Assessment Approach
    - 1.1 Background
    - 1.2 Assessment Objectives
    - 1.3 Methodology
    - 1.4 Assumptions and Limitations
-3. [Part 1: The Initial Discovery and Risk Triage](#part-1-the-initial-discovery-and-risk-triage)
+3. Part 1: The Initial Discovery and Risk Triage
    - 1.1 The Whistleblower Email
    - 1.2 Risk Assessment Matrix
-4. [Part 2: The Compliance Audit Deep Dive](#part-2-the-compliance-audit-deep-dive)
+4. Part 2: The Compliance Audit Deep Dive
    - 2.1 Scoping the Audit
    - 2.2 Evidence Gathering Plan – Allegation A
    - 2.3 Drafting the Audit Finding – Allegation C
-5. [Part 3: Navigating the Legal and Regulatory Maze](#part-3-navigating-the-legal-and-regulatory-maze)
+5. Part 3: Navigating the Legal and Regulatory Maze
    - 3.1 The Regulator Knocks – CNIL and Schrems II
    - 3.2 The Lawsuit – California CCPA/CPRA
    - 3.3 The Settlement Dilemma – Deferred Prosecution Agreement
-6. [Part 4: The Strategic Roadmap and Board Presentation](#part-4-the-strategic-roadmap-and-board-presentation)
+6. Part 4: The Strategic Roadmap and Board Presentation
    - 4.1 The Remediation Plan
    - 4.2 Tone at the Top – Board Opening Statement
-7. [Bonus Challenge: Future-Proofing GlobalSync](#bonus-challenge-future-proofing-globalsync)
-8. [Conclusion and Strategic Recommendations](#8-conclusion-and-strategic-recommendations)
-9. [References](#9-references)
-10. [AI Usage Declaration](#10-ai-usage-declaration)
+7. Bonus Challenge: Future-Proofing GlobalSync
+8. Conclusion and Strategic Recommendations
+9. References
+10. AI Usage Declaration
 
----
-
-# EXECUTIVE SUMMARY
+# **EXECUTIVE SUMMARY**
 
 GlobalSync Inc. is a multinational technology organisation experiencing a significant compliance crisis following a whistleblower disclosure concerning weaknesses in its data protection, anti-corruption, data subject rights and financial reporting controls.
 
@@ -69,12 +64,12 @@ Four allegations were assessed:
 
 A preliminary 5 × 5 risk assessment produced the following results:
 
-| Allegation | Likelihood | Impact | Initial Risk Score | Initial Risk Rating |
-|---|---:|---:|---:|---|
-| A – EU–US Data Transfers | 4 | 5 | 20/25 | Critical |
-| B – Brazilian Government Incentives | 3 | 5 | 15/25 | Very High |
-| C – Data Deletion Requests | 4 | 4 | 16/25 | Very High |
-| D – Financial Reporting Controls | 3 | 4 | 12/25 | High |
+| Allegation                          | Likelihood | Impact | Initial Risk Score | Initial Risk Rating |
+| ----------------------------------- | ---------- | ------ | ------------------ | ------------------- |
+| A – EU–US Data Transfers            | 4          | 5      | 20/25              | Critical            |
+| B – Brazilian Government Incentives | 3          | 5      | 15/25              | Very High           |
+| C – Data Deletion Requests          | 4          | 4      | 16/25              | Very High           |
+| D – Financial Reporting Controls    | 3          | 4      | 12/25              | High                |
 
 These are preliminary inherent-risk scores based on the original allegations. The audit subsequently confirmed that GlobalSync had no formal centralised process for data subject requests and that 40% of deletion requests in the tested sample had never been actioned.
 
@@ -95,11 +90,9 @@ The overall recommendation is to treat compliance remediation as a strategic bus
 
 A properly governed compliance programme will reduce legal exposure, strengthen accountability, protect customer trust and improve GlobalSync's readiness for its proposed European merger.
 
----
+# **1. INTRODUCTION AND ASSESSMENT APPROACH**
 
-# 1. INTRODUCTION AND ASSESSMENT APPROACH
-
-## 1.1 Background
+## **1.1 Background**
 
 GlobalSync Inc. is a multinational technology company headquartered in California, United States, with significant business operations in the European Union and Brazil.
 
@@ -113,7 +106,7 @@ The Board has appointed a new Chief Compliance Officer to investigate these conc
 
 The situation requires immediate attention because the company is preparing for a major European merger within six months.
 
-## 1.2 Assessment Objectives
+## **1.2 Assessment Objectives**
 
 This assessment seeks to achieve the following objectives:
 
@@ -126,7 +119,7 @@ This assessment seeks to achieve the following objectives:
 7. Develop a structured Corrective Action Plan with clear ownership, deadlines and success metrics.
 8. Recommend strategic improvements that strengthen compliance governance and support the proposed merger.
 
-## 1.3 Methodology
+## **1.3 Methodology**
 
 A risk-based compliance assessment methodology was adopted.
 
@@ -148,7 +141,7 @@ The assessment involved the following activities:
 
 **Strategic recommendations:** Identifying long-term investments that can improve compliance monitoring and organisational resilience.
 
-## 1.4 Assumptions and Limitations
+## **1.4 Assumptions and Limitations**
 
 This assessment is based on the facts provided in the GRC104 case-study scenario.
 
@@ -165,17 +158,15 @@ The assessment is an academic compliance analysis and does not constitute legal 
 
 GlobalSync should obtain appropriate legal advice from qualified professionals in the United States, European Union and Brazil.
 
----
+# **PART 1: THE INITIAL DISCOVERY AND RISK TRIAGE**
 
-# PART 1: THE INITIAL DISCOVERY AND RISK TRIAGE
-
-## 1.1 THE WHISTLEBLOWER EMAIL
+## **1.1 THE WHISTLEBLOWER EMAIL**
 
 The whistleblower's allegations indicate potential failures in GlobalSync's legal compliance obligations and internal control environment.
 
 Each allegation is assessed below based on the primary regulatory framework, potential legal implications and key dimensions of the non-compliance.
 
-### Allegation A: Improper EU–US Data Transfers
+### **Allegation A: Improper EU–US Data Transfers**
 
 **Description:** Customer data belonging to EU clients is being transferred to and processed in GlobalSync's primary US data centre without a properly established legal mechanism.
 
@@ -213,7 +204,7 @@ However, continued transfers after management becomes aware of the absence of a 
 
 The risk is potentially systemic because the central US data centre may receive information from multiple EU customers.
 
-### Allegation B: Potential Bribery in Brazil
+### **Allegation B: Potential Bribery in Brazil**
 
 **Description:** GlobalSync's Brazilian sales team has allegedly offered significant incentives to obtain government contracts.
 
@@ -263,7 +254,7 @@ The investigation must establish:
 
 The conduct may be isolated or systemic depending on whether the alleged practice was limited to specific sales representatives or formed part of an established sales culture.
 
-### Allegation C: Failure to Manage Customer Data Deletion Requests
+### **Allegation C: Failure to Manage Customer Data Deletion Requests**
 
 **Description:** GlobalSync has no centralised process for receiving, tracking and completing customer data deletion requests.
 
@@ -300,7 +291,7 @@ The absence of a centralised process suggests that responsibility is fragmented 
 
 The issue is unlikely to be an isolated employee error because the underlying control environment is inadequate.
 
-### Allegation D: Ineffective Financial Reporting Controls
+### **Allegation D: Ineffective Financial Reporting Controls**
 
 **Description:** GlobalSync cannot reliably demonstrate that its financial reporting controls are effective.
 
@@ -338,20 +329,18 @@ However, deliberate manipulation or management override must also be investigate
 
 The inability to demonstrate control effectiveness across reporting cycles suggests a potentially systemic weakness.
 
-### Task 1.1 Summary Table
+### **Task 1.1 Summary Table**
 
-| Allegation | Primary Regulation / Framework | Potential Legal Implication | Key Dimension |
-|---|---|---|---|
-| A – EU–US Data Transfers | GDPR Articles 44–49 | Regulatory orders, transfer suspension, administrative fines and potential civil claims. | Potentially unintentional initially; systemic exposure. |
-| B – Brazilian Government Incentives | FCPA and Brazilian Clean Company Act | Criminal or civil enforcement, corporate penalties, procurement consequences and individual liability. | Potentially intentional; systemic or isolated depending on investigation. |
-| C – Deletion Request Failures | GDPR Articles 12 and 17; CCPA/CPRA | Regulatory enforcement, corrective orders, financial penalties and possible claims under applicable legal theories. | Unintentional but systemic. |
-| D – Financial Reporting Controls | SOX Sections 302 and 404, where applicable; COSO | SEC enforcement, restatements, material weakness disclosures and potential investor claims. | Intent not established; potentially systemic. |
+| Allegation                          | Primary Regulation / Framework                   | Potential Legal Implication                                                                                         | Key Dimension                                                             |
+| ----------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| A – EU–US Data Transfers            | GDPR Articles 44–49                              | Regulatory orders, transfer suspension, administrative fines and potential civil claims.                            | Potentially unintentional initially; systemic exposure.                   |
+| B – Brazilian Government Incentives | FCPA and Brazilian Clean Company Act             | Criminal or civil enforcement, corporate penalties, procurement consequences and individual liability.              | Potentially intentional; systemic or isolated depending on investigation. |
+| C – Deletion Request Failures       | GDPR Articles 12 and 17; CCPA/CPRA               | Regulatory enforcement, corrective orders, financial penalties and possible claims under applicable legal theories. | Unintentional but systemic.                                               |
+| D – Financial Reporting Controls    | SOX Sections 302 and 404, where applicable; COSO | SEC enforcement, restatements, material weakness disclosures and potential investor claims.                         | Intent not established; potentially systemic.                             |
 
----
+## **1.2 RISK ASSESSMENT MATRIX**
 
-## 1.2 RISK ASSESSMENT MATRIX
-
-### Risk Assessment Methodology
+### **Risk Assessment Methodology**
 
 A 5 × 5 risk matrix was used to assess the likelihood and potential impact of each allegation.
 
@@ -359,47 +348,47 @@ The overall risk score is calculated by multiplying the likelihood score by the 
 
 **Risk Score = Likelihood × Impact**
 
-### Likelihood Scale
+### **Likelihood Scale**
 
-| Score | Likelihood | Description |
-|---|---|---|
-| 1 | Rare | The event is highly unlikely to occur. |
-| 2 | Unlikely | The event could occur but is not expected under normal circumstances. |
-| 3 | Possible | The event may occur under certain conditions. |
-| 4 | Likely | The event is expected to occur or recur. |
-| 5 | Almost Certain | The event is highly probable, recurring or already clearly evidenced. |
+| Score | Likelihood     | Description                                                           |
+| ----- | -------------- | --------------------------------------------------------------------- |
+| 1     | Rare           | The event is highly unlikely to occur.                                |
+| 2     | Unlikely       | The event could occur but is not expected under normal circumstances. |
+| 3     | Possible       | The event may occur under certain conditions.                         |
+| 4     | Likely         | The event is expected to occur or recur.                              |
+| 5     | Almost Certain | The event is highly probable, recurring or already clearly evidenced. |
 
-### Impact Scale
+### **Impact Scale**
 
-| Score | Impact | Description |
-|---|---|---|
-| 1 | Insignificant | Minimal operational or financial consequences. |
-| 2 | Minor | Limited disruption with manageable consequences. |
-| 3 | Moderate | Noticeable disruption and moderate financial or reputational consequences. |
-| 4 | Major | Significant financial, legal, operational or reputational consequences. |
-| 5 | Catastrophic | Severe regulatory, financial, criminal, operational or organisational consequences. |
+| Score | Impact        | Description                                                                         |
+| ----- | ------------- | ----------------------------------------------------------------------------------- |
+| 1     | Insignificant | Minimal operational or financial consequences.                                      |
+| 2     | Minor         | Limited disruption with manageable consequences.                                    |
+| 3     | Moderate      | Noticeable disruption and moderate financial or reputational consequences.          |
+| 4     | Major         | Significant financial, legal, operational or reputational consequences.             |
+| 5     | Catastrophic  | Severe regulatory, financial, criminal, operational or organisational consequences. |
 
-### Overall Risk Rating
+### **Overall Risk Rating**
 
 | Risk Score | Risk Rating |
-|---|---|
-| 1–4 | Low |
-| 5–9 | Moderate |
-| 10–14 | High |
-| 15–19 | Very High |
-| 20–25 | Critical |
+| ---------- | ----------- |
+| 1–4        | Low         |
+| 5–9        | Moderate    |
+| 10–14      | High        |
+| 15–19      | Very High   |
+| 20–25      | Critical    |
 
-### 5 × 5 Risk Matrix
+### **5 × 5 Risk Matrix**
 
 The following matrix presents the initial placement of the four allegations.
 
-| Likelihood ↓ / Impact → | 1 – Insignificant | 2 – Minor | 3 – Moderate | 4 – Major | 5 – Catastrophic |
-|---|---:|---:|---:|---:|---:|
-| **5 – Almost Certain** | 5 | 10 | 15 | 20 | 25 |
-| **4 – Likely** | 4 | 8 | 12 | **16 (C)** | **20 (A)** |
-| **3 – Possible** | 3 | 6 | 9 | **12 (D)** | **15 (B)** |
-| **2 – Unlikely** | 2 | 4 | 6 | 8 | 10 |
-| **1 – Rare** | 1 | 2 | 3 | 4 | 5 |
+| Likelihood ↓ / Impact → | 1 – Insignificant | 2 – Minor | 3 – Moderate | 4 – Major  | 5 – Catastrophic |
+| ----------------------- | ----------------- | --------- | ------------ | ---------- | ---------------- |
+| **5 – Almost Certain**  | 5                 | 10        | 15           | 20         | 25               |
+| **4 – Likely**          | 4                 | 8         | 12           | **16 (C)** | **20 (A)**       |
+| **3 – Possible**        | 3                 | 6         | 9            | **12 (D)** | **15 (B)**       |
+| **2 – Unlikely**        | 2                 | 4         | 6            | 8          | 10               |
+| **1 – Rare**            | 1                 | 2         | 3            | 4          | 5                |
 
 **Legend:**
 
@@ -408,9 +397,9 @@ The following matrix presents the initial placement of the four allegations.
 - C = Data Deletion Request Failures.
 - D = Financial Reporting Controls.
 
-### Justification of Risk Placement
+### **Justification of Risk Placement**
 
-#### Allegation A: EU–US Data Transfers
+#### **Allegation A: EU–US Data Transfers**
 
 **Likelihood:** 4 – Likely.
 
@@ -430,7 +419,7 @@ Such an intervention could disrupt customer operations and threaten the planned 
 
 For these reasons, the allegation receives the highest initial risk rating.
 
-#### Allegation B: Potential Bribery in Brazil
+#### **Allegation B: Potential Bribery in Brazil**
 
 **Likelihood:** 3 – Possible.
 
@@ -446,7 +435,7 @@ The consequences could extend beyond Brazil because the organisation is headquar
 
 The possible legal and reputational impact is therefore catastrophic, although the likelihood remains Possible until the transactions are investigated.
 
-#### Allegation C: Data Deletion Request Failures
+#### **Allegation C: Data Deletion Request Failures**
 
 **Likelihood:** 4 – Likely.
 
@@ -464,7 +453,7 @@ The later confirmation that 40% of sampled requests were not actioned strengthen
 
 The risk should therefore be escalated to **CRITICAL** until the complete affected population has been identified and the control environment has been independently tested.
 
-#### Allegation D: Financial Reporting Controls
+#### **Allegation D: Financial Reporting Controls**
 
 **Likelihood:** 3 – Possible.
 
@@ -482,7 +471,7 @@ However, the allegation does not establish that fraud or intentional manipulatio
 
 The initial risk rating is therefore High.
 
-### Risk Governance Note
+### **Risk Governance Note**
 
 The scores above represent inherent risk before remediation.
 
@@ -490,13 +479,11 @@ Residual risk should be calculated after evaluating the design and operating eff
 
 For Allegation C, the confirmed 40% sample failure and absence of a formal process justify a Critical rating pending a complete population review.
 
----
+# **PART 2: THE COMPLIANCE AUDIT DEEP DIVE**
 
-# PART 2: THE COMPLIANCE AUDIT DEEP DIVE
+## **2.1 SCOPING THE AUDIT**
 
-## 2.1 SCOPING THE AUDIT
-
-### Audit Objective
+### **Audit Objective**
 
 The primary objective of the targeted compliance audit is to determine whether GlobalSync's compliance controls are appropriately designed, implemented and operating effectively.
 
@@ -504,7 +491,7 @@ The audit will investigate the four allegations, establish the extent of the wea
 
 The audit will also evaluate whether the organisation is prepared to meet its regulatory obligations and withstand the due diligence process associated with the proposed merger.
 
-### Audit Period
+### **Audit Period**
 
 The proposed review period is the most recent 18 months.
 
@@ -512,18 +499,18 @@ The period may be extended where initial evidence suggests that a compliance fai
 
 The audit will use risk-based sampling. However, full-population analysis should be performed wherever complete system data and logs are available, particularly for deletion requests and financial transactions.
 
-### Audit Scope
+### **Audit Scope**
 
 The audit will cover the following business units and operational processes.
 
-| Audit Area | Business Units / Owners | Processes and Data Flows | Key Audit Questions |
-|---|---|---|---|
-| International Privacy and Data Transfers | EU Privacy Office, DPO, US Cloud Operations, Infrastructure, Security Engineering, Procurement and Vendor Management. | EU data collection, cloud storage, US replication, backups, support access, disaster recovery and subprocessors. | Is every transfer supported by a valid mechanism? Are SCCs, DPF certifications or BCRs applicable and properly documented? Are technical safeguards operating? |
-| Brazil Sales and Public-Sector Contracting | Brazil Sales Leadership, Finance, Legal, Procurement, Account Executives and Channel Partners. | Government tenders, commissions, discounts, gifts, hospitality, sponsorships, consultancy payments and third-party relationships. | Were improper payments made? Were intermediaries properly vetted? Were payments authorised and accurately recorded? |
-| Data Subject Request Management | Privacy Office, DPO, Customer Support, Product Operations, Engineering and Vendor Management. | Request intake, identity verification, case tracking, deletion jobs, processor instructions, legal holds and completion evidence. | Are requests centrally recorded? Are statutory deadlines monitored? Can GlobalSync demonstrate that data was actually deleted or that a lawful exception applies? |
-| Financial Reporting Controls | Finance, Controller, FP&A, Internal Audit, IT and External Audit Liaison. | Journal entries, reconciliations, financial close, access controls, change management, management approvals and reporting certifications. | Are key controls designed, assigned, performed, reviewed and supported by reliable evidence? |
+| Audit Area                                 | Business Units / Owners                                                                                               | Processes and Data Flows                                                                                                                  | Key Audit Questions                                                                                                                                               |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| International Privacy and Data Transfers   | EU Privacy Office, DPO, US Cloud Operations, Infrastructure, Security Engineering, Procurement and Vendor Management. | EU data collection, cloud storage, US replication, backups, support access, disaster recovery and subprocessors.                          | Is every transfer supported by a valid mechanism? Are SCCs, DPF certifications or BCRs applicable and properly documented? Are technical safeguards operating?    |
+| Brazil Sales and Public-Sector Contracting | Brazil Sales Leadership, Finance, Legal, Procurement, Account Executives and Channel Partners.                        | Government tenders, commissions, discounts, gifts, hospitality, sponsorships, consultancy payments and third-party relationships.         | Were improper payments made? Were intermediaries properly vetted? Were payments authorised and accurately recorded?                                               |
+| Data Subject Request Management            | Privacy Office, DPO, Customer Support, Product Operations, Engineering and Vendor Management.                         | Request intake, identity verification, case tracking, deletion jobs, processor instructions, legal holds and completion evidence.         | Are requests centrally recorded? Are statutory deadlines monitored? Can GlobalSync demonstrate that data was actually deleted or that a lawful exception applies? |
+| Financial Reporting Controls               | Finance, Controller, FP&A, Internal Audit, IT and External Audit Liaison.                                             | Journal entries, reconciliations, financial close, access controls, change management, management approvals and reporting certifications. | Are key controls designed, assigned, performed, reviewed and supported by reliable evidence?                                                                      |
 
-### Key Audit Objectives
+### **Key Audit Objectives**
 
 The audit will seek to:
 
@@ -536,7 +523,7 @@ The audit will seek to:
 7. Recommend practical corrective actions.
 8. Establish a baseline for future compliance monitoring.
 
-### Audit Governance and Independence
+### **Audit Governance and Independence**
 
 The CCO will sponsor the audit and provide oversight.
 
@@ -558,11 +545,9 @@ A legal hold should be issued for relevant:
 
 Employees implicated in a control failure should not independently approve the audit conclusion relating to that control.
 
----
+## **2.2 EVIDENCE GATHERING PLAN – ALLEGATION A**
 
-## 2.2 EVIDENCE GATHERING PLAN – ALLEGATION A
-
-### Audit Focus
+### **Audit Focus**
 
 The objective is to establish whether GlobalSync transfers EU customer information to the United States through a legally recognised mechanism and whether the appropriate safeguards operate in practice.
 
@@ -570,7 +555,7 @@ The investigation must examine the complete transfer chain, including the EU exp
 
 The existence of a signed contract alone is insufficient evidence that a transfer is compliant.
 
-### A. Document Review – First Three Documents to Request
+### **A. Document Review – First Three Documents to Request**
 
 **Document 1: Record of Processing Activities (RoPA) and Data-Flow Architecture Diagrams**
 
@@ -630,11 +615,11 @@ These should include:
 
 To evaluate whether the safeguards described in the transfer documentation are appropriate and effectively implemented.
 
-### B. Interviews – Three Job Roles and Key Questions
+### **B. Interviews – Three Job Roles and Key Questions**
 
 The audit team should conduct structured interviews with the following personnel.
 
-#### Interview 1: Data Protection Officer (DPO) / Head of Privacy
+#### **Interview 1: Data Protection Officer (DPO) / Head of Privacy**
 
 **Question 1:**
 
@@ -648,7 +633,7 @@ Which legal transfer mechanisms support the international data transfers, and ho
 
 To establish whether privacy governance, legal reviews and transfer approvals are properly implemented.
 
-#### Interview 2: Cloud Infrastructure / Data Centre Architect
+#### **Interview 2: Cloud Infrastructure / Data Centre Architect**
 
 **Question 1:**
 
@@ -662,7 +647,7 @@ What encryption, key-management, access-control and logging measures are current
 
 To verify the actual technical data flows and determine whether security safeguards are effective.
 
-#### Interview 3: General Counsel / International Privacy Counsel
+#### **Interview 3: General Counsel / International Privacy Counsel**
 
 **Question 1:**
 
@@ -676,7 +661,7 @@ What Transfer Impact Assessments, supplementary measures, regulatory communicati
 
 To evaluate the legal basis of the transfer arrangements and determine whether GlobalSync has adequately addressed the risks identified by Schrems II.
 
-### C. Control Testing – Verify the Transfer Mechanism
+### **C. Control Testing – Verify the Transfer Mechanism**
 
 The audit team will perform a sample-based control test.
 
@@ -745,7 +730,7 @@ Such exceptions must be referred immediately to Legal and the CCO.
 
 Where the transfer cannot be justified, GlobalSync should suspend it where legally and operationally appropriate until the necessary safeguards are established.
 
-### Expected Audit Evidence
+### **Expected Audit Evidence**
 
 The audit should produce:
 
@@ -759,15 +744,13 @@ The audit should produce:
 - A remediation register.
 - A documented conclusion regarding the operating effectiveness of transfer controls.
 
----
+## **2.3 DRAFTING THE AUDIT FINDING – ALLEGATION C**
 
-## 2.3 DRAFTING THE AUDIT FINDING – ALLEGATION C
-
-### Formal Audit Finding
+### **Formal Audit Finding**
 
 **Finding Title:** Failure to Establish a Formal Data Subject Request Process – 40% of Sampled Deletion Requests Were Not Actioned.
 
-### Condition
+### **Condition**
 
 The audit confirmed that GlobalSync does not have a formal, centralised process for receiving, recording, assigning, tracking, escalating, completing and evidencing Data Subject Requests (DSRs).
 
@@ -777,7 +760,7 @@ A sample of deletion requests examined during the audit revealed that 40% of the
 
 The 40% represents the observed sample result. The total number of affected requests must be established through a complete review of the available request population.
 
-### Criteria
+### **Criteria**
 
 Under GDPR Article 12(2):
 
@@ -797,7 +780,7 @@ Under the applicable California regulations, businesses generally must:
 
 GlobalSync should therefore have a documented process capable of receiving, assessing, tracking, completing and evidencing customer deletion requests within the applicable legal timeframes.
 
-### Cause
+### **Cause**
 
 Initial root-cause indicators include:
 
@@ -813,7 +796,7 @@ Initial root-cause indicators include:
 
 These indicators should be validated through interviews, walkthroughs and system evidence rather than treated as conclusively established causes.
 
-### Effect
+### **Effect**
 
 Failure to action deletion requests may result in:
 
@@ -830,7 +813,7 @@ Failure to action deletion requests may result in:
 
 The weakness also creates an accountability problem because GlobalSync cannot reliably demonstrate what information was deleted, when the deletion occurred or whether all relevant processors completed the required action.
 
-### Risk Rating
+### **Risk Rating**
 
 **CRITICAL**
 
@@ -849,11 +832,9 @@ The rating should remain Critical until:
 - End-to-end deletion is tested.
 - Independent assurance confirms sustained control effectiveness.
 
----
+# **PART 3: NAVIGATING THE LEGAL AND REGULATORY MAZE**
 
-# PART 3: NAVIGATING THE LEGAL AND REGULATORY MAZE
-
-## 3.1 THE REGULATOR KNOCKS – CNIL AND SCHREMS II
+## **3.1 THE REGULATOR KNOCKS – CNIL AND SCHREMS II**
 
 The French Data Protection Authority (CNIL) has issued a formal inquiry concerning GlobalSync's transfer of EU customer information to the United States.
 
@@ -861,13 +842,13 @@ The inquiry references the Schrems II judgment and requests information about th
 
 The situation creates an urgent requirement for GlobalSync to establish the legal basis for every affected international data flow.
 
-### A. Possible Legal Transfer Mechanisms Under the GDPR After Schrems II
+### **A. Possible Legal Transfer Mechanisms Under the GDPR After Schrems II**
 
 The GDPR permits international transfers under Chapter V, provided the applicable legal requirements are satisfied.
 
 The main mechanisms are:
 
-#### 1. Adequacy Decisions – GDPR Article 45
+#### **1. Adequacy Decisions – GDPR Article 45**
 
 An adequacy decision is adopted by the European Commission where it determines that a third country or defined framework provides an adequate level of personal data protection.
 
@@ -879,7 +860,7 @@ GlobalSync cannot rely on the DPF simply because its data centre is located in t
 
 The exact receiving legal entity must be eligible and actively certified.
 
-#### 2. Standard Contractual Clauses – GDPR Article 46
+#### **2. Standard Contractual Clauses – GDPR Article 46**
 
 The European Commission has approved Standard Contractual Clauses as a recognised international data transfer safeguard.
 
@@ -893,7 +874,7 @@ The organisation must assess whether the legal environment in the destination co
 
 Where necessary, supplementary technical and organisational measures must be implemented.
 
-#### 3. Binding Corporate Rules – GDPR Article 47
+#### **3. Binding Corporate Rules – GDPR Article 47**
 
 Binding Corporate Rules (BCRs) provide a governance mechanism for international personal data transfers within multinational corporate groups.
 
@@ -903,7 +884,7 @@ BCRs require approval from the competent supervisory authority through the appli
 
 They are particularly useful for organisations that routinely transfer personal data between several entities within the same corporate group.
 
-#### 4. Article 49 Derogations
+#### **4. Article 49 Derogations**
 
 Article 49 establishes limited circumstances in which international data transfers may take place without an adequacy decision or Article 46 safeguards.
 
@@ -918,7 +899,7 @@ Examples include:
 
 These derogations are narrow and should not normally be used as the routine legal mechanism for large-scale, continuous international customer data transfers.
 
-### B. Which Mechanism Is Most Robust?
+### **B. Which Mechanism Is Most Robust?**
 
 There is no universally superior mechanism for every international data transfer. The appropriate choice depends on the recipient, data flow and organisational structure.
 
@@ -930,7 +911,7 @@ Where DPF coverage is unavailable or insufficient, properly executed SCCs suppor
 
 **Recommendation:** GlobalSync should map each international data flow and select the mechanism appropriate to that specific flow rather than relying on a single agreement for every transfer.
 
-### C. What GlobalSync Must Do to Implement the Mechanism
+### **C. What GlobalSync Must Do to Implement the Mechanism**
 
 The following actions are required.
 
@@ -990,7 +971,7 @@ Changes in law, cloud architecture, recipient entities or data types should trig
 
 Transfers that cannot maintain the required level of protection should be suspended where required.
 
-### D. Current EU–US Data Privacy Framework Position
+### **D. Current EU–US Data Privacy Framework Position**
 
 The European Commission adopted the EU–US Data Privacy Framework adequacy decision on 10 July 2023.
 
@@ -1002,7 +983,7 @@ The existence of the pending appeal does not, by itself, revoke or suspend the a
 
 GlobalSync should nevertheless monitor the case and verify the current legal status and the recipient's certification before relying on the DPF for a transfer.
 
-### E. Maximum Potential GDPR Fine
+### **E. Maximum Potential GDPR Fine**
 
 Under GDPR Article 83(5), the maximum administrative fine for the relevant serious infringements is:
 
@@ -1020,15 +1001,13 @@ GlobalSync should preserve all relevant evidence, appoint legal counsel to coord
 
 The company must not claim that all transfers are compliant until this has been verified.
 
----
-
-## 3.2 THE LAWSUIT – CALIFORNIA CCPA/CPRA
+## **3.2 THE LAWSUIT – CALIFORNIA CCPA/CPRA**
 
 A class-action lawsuit has been filed in California on behalf of individuals whose deletion requests were allegedly ignored.
 
 The legal issues must be examined carefully because the existence of a deletion-right violation does not automatically establish a private damages action under the CCPA.
 
-### A. Applicable California Law
+### **A. Applicable California Law**
 
 The relevant legislation is the California Consumer Privacy Act of 2018 (CCPA), as amended by the California Privacy Rights Act (CPRA).
 
@@ -1036,7 +1015,7 @@ California Civil Code §1798.105 establishes the consumer's right to request del
 
 Where GlobalSync is subject to the law, it must provide appropriate methods for consumers to submit deletion requests and must respond within the applicable regulatory timeframes.
 
-### B. Specific Consumer Right Violated
+### **B. Specific Consumer Right Violated**
 
 The substantive consumer right implicated is:
 
@@ -1056,7 +1035,7 @@ However, it must handle and communicate its decision appropriately.
 
 GlobalSync's lack of a reliable deletion process creates a substantial risk of failing to meet these obligations.
 
-### C. Important Issue: Can Consumers Sue Privately Under the CCPA?
+### **C. Important Issue: Can Consumers Sue Privately Under the CCPA?**
 
 A critical distinction must be made.
 
@@ -1078,7 +1057,7 @@ Therefore, counsel must examine the actual lawsuit to determine whether it inclu
 
 GlobalSync should preserve relevant records, assess the pleadings and avoid making assumptions about the lawsuit's legal validity.
 
-### D. Key Difference Between CCPA/CPRA and GDPR Private Enforcement
+### **D. Key Difference Between CCPA/CPRA and GDPR Private Enforcement**
 
 The two legal frameworks differ significantly in the scope of individual enforcement rights.
 
@@ -1098,7 +1077,7 @@ The GDPR provides broader individual judicial remedy and compensation rights.
 
 The GDPR does not create an identical US-style statutory-damages class action. Collective redress depends partly on Member State law.
 
-### Implications for GlobalSync
+### **Implications for GlobalSync**
 
 GlobalSync must treat the deletion-request problem as a serious compliance failure regardless of whether the class action establishes a private CCPA claim.
 
@@ -1106,13 +1085,11 @@ Failure to respect data subject rights can still attract regulatory action, repu
 
 The appropriate response is to correct the underlying process rather than focus solely on defending the lawsuit.
 
----
-
-## 3.3 THE SETTLEMENT DILEMMA – DEFERRED PROSECUTION AGREEMENT
+## **3.3 THE SETTLEMENT DILEMMA – DEFERRED PROSECUTION AGREEMENT**
 
 The United States Department of Justice has begun investigating the bribery allegations involving Brazil and has offered GlobalSync a Deferred Prosecution Agreement (DPA).
 
-### A. What Is a Deferred Prosecution Agreement?
+### **A. What Is a Deferred Prosecution Agreement?**
 
 A Deferred Prosecution Agreement is a negotiated resolution in which the DOJ agrees to defer prosecution for a specified period while the company fulfils agreed legal and compliance obligations.
 
@@ -1124,7 +1101,7 @@ A material breach may result in prosecution.
 
 A DPA is not complete immunity from liability. It generally involves negotiated obligations, cooperation requirements and potentially financial penalties.
 
-### B. Two Key Benefits of Accepting the DPA
+### **B. Two Key Benefits of Accepting the DPA**
 
 **Benefit 1: Avoidance of an Immediate Criminal Conviction**
 
@@ -1144,7 +1121,7 @@ This may provide a clearer basis for merger due diligence than leaving the crimi
 
 However, the agreement and underlying facts may become public.
 
-### C. One Major Obligation Under the DPA
+### **C. One Major Obligation Under the DPA**
 
 GlobalSync will likely be required to implement and maintain an effective anti-corruption compliance programme.
 
@@ -1165,7 +1142,7 @@ The agreement may also require financial penalties, disgorgement or an independe
 
 An independent monitor is not automatic in every DPA; its requirement depends on the negotiated resolution and the DOJ's assessment.
 
-### Recommendation
+### **Recommendation**
 
 GlobalSync should have independent US legal counsel review the proposed DPA before acceptance.
 
@@ -1173,13 +1150,11 @@ The Board should assess the financial obligations, public disclosure implication
 
 The company should not accept obligations it cannot realistically implement.
 
----
+# **PART 4: THE STRATEGIC ROADMAP AND BOARD PRESENTATION**
 
-# PART 4: THE STRATEGIC ROADMAP AND BOARD PRESENTATION
+## **4.1 THE REMEDIATION PLAN – ALLEGATION C**
 
-## 4.1 THE REMEDIATION PLAN – ALLEGATION C
-
-### Corrective Action Plan (CAP)
+### **Corrective Action Plan (CAP)**
 
 **Finding:** Absence of a formal DSR process, resulting in 40% of sampled deletion requests remaining unactioned.
 
@@ -1193,19 +1168,19 @@ The corrective action programme will focus on resolving the existing backlog, pr
 
 The deadlines below assume Board approval on 1 December 2026. They represent internal target dates, not extensions of statutory deadlines. Urgent and overdue requests must be addressed earlier.
 
-### Corrective Action Plan
+### **Corrective Action Plan**
 
-| No. | Specific Action Item | Assigned Department / Owner | Target Completion Date | Metric for Success |
-|---|---|---|---|---|
-| 1 | Contain and reconcile the existing deletion-request backlog. Preserve request records, collect data from email, support tickets and other intake channels, identify overdue cases and assign ownership for each request. | Privacy Officer / DPO, Customer Support and Legal | 15 December 2026 | 100% of identifiable requests from the preceding 18 months reconciled to a case record. Every overdue request has an owner and documented decision. No request is silently discarded. |
-| 2 | Develop and approve a formal global DSR policy and operating procedure. Define request intake, identity verification, statutory exceptions, escalation, legal holds, processor instructions, response templates and closure evidence. | CCO and Privacy Office, supported by Legal and Regional Privacy Leads | 15 January 2027 | Approved DSR policy and RACI. All relevant jurisdictions mapped. All in-scope staff roles assigned and documented. |
-| 3 | Implement a centralised DSR case-management workflow. Integrate web forms, customer support tickets and privacy email. Introduce case IDs, due dates, reminders, escalation alerts and management dashboards. | IT, Product Engineering and Privacy Operations | 31 January 2027 | At least 99% of inbound requests captured in one register. 100% of requests have an owner, due date and status. No orphaned requests in weekly reconciliation. |
-| 4 | Strengthen and test deletion fulfilment across the organisation's data estate. Map data locations, implement deletion or appropriate de-identification, manage processor instructions and document lawful backup or retention exceptions. | Engineering, Data Operations, Information Security and Vendor Management | 28 February 2027 | Successful end-to-end deletion tests across all critical systems and processors. 100% of test cases produce completion evidence. All exceptions are legally approved, time-limited and logged. |
-| 5 | Provide employee training, establish monthly quality reviews and conduct independent control validation. Monitor overdue requests, exceptions, reopened cases and processor confirmations. | Compliance Learning, Privacy Office and Internal Audit | 31 March 2027 | 100% training completion for in-scope employees. Three consecutive months of testing show 100% of sampled requests handled within applicable legal deadlines and 100% of exceptions escalated. Internal Audit validates design and operating effectiveness. |
+| No. | Specific Action Item                                                                                                                                                                                                                      | Assigned Department / Owner                                              | Target Completion Date | Metric for Success                                                                                                                                                                                                                                          |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Contain and reconcile the existing deletion-request backlog. Preserve request records, collect data from email, support tickets and other intake channels, identify overdue cases and assign ownership for each request.                  | Privacy Officer / DPO, Customer Support and Legal                        | 15 December 2026       | 100% of identifiable requests from the preceding 18 months reconciled to a case record. Every overdue request has an owner and documented decision. No request is silently discarded.                                                                       |
+| 2   | Develop and approve a formal global DSR policy and operating procedure. Define request intake, identity verification, statutory exceptions, escalation, legal holds, processor instructions, response templates and closure evidence.     | CCO and Privacy Office, supported by Legal and Regional Privacy Leads    | 15 January 2027        | Approved DSR policy and RACI. All relevant jurisdictions mapped. All in-scope staff roles assigned and documented.                                                                                                                                          |
+| 3   | Implement a centralised DSR case-management workflow. Integrate web forms, customer support tickets and privacy email. Introduce case IDs, due dates, reminders, escalation alerts and management dashboards.                             | IT, Product Engineering and Privacy Operations                           | 31 January 2027        | At least 99% of inbound requests captured in one register. 100% of requests have an owner, due date and status. No orphaned requests in weekly reconciliation.                                                                                              |
+| 4   | Strengthen and test deletion fulfilment across the organisation's data estate. Map data locations, implement deletion or appropriate de-identification, manage processor instructions and document lawful backup or retention exceptions. | Engineering, Data Operations, Information Security and Vendor Management | 28 February 2027       | Successful end-to-end deletion tests across all critical systems and processors. 100% of test cases produce completion evidence. All exceptions are legally approved, time-limited and logged.                                                              |
+| 5   | Provide employee training, establish monthly quality reviews and conduct independent control validation. Monitor overdue requests, exceptions, reopened cases and processor confirmations.                                                | Compliance Learning, Privacy Office and Internal Audit                   | 31 March 2027          | 100% training completion for in-scope employees. Three consecutive months of testing show 100% of sampled requests handled within applicable legal deadlines and 100% of exceptions escalated. Internal Audit validates design and operating effectiveness. |
 
-### Explanation of Corrective Actions
+### **Explanation of Corrective Actions**
 
-#### Action 1: Contain and Reconcile the Existing Backlog
+#### **Action 1: Contain and Reconcile the Existing Backlog**
 
 The first priority is to establish how many deletion requests were received, completed, delayed, ignored or incorrectly closed.
 
@@ -1215,7 +1190,7 @@ The Privacy Office should create a consolidated register containing all identifi
 
 Each overdue request should be assigned to an accountable employee for immediate assessment.
 
-#### Action 2: Establish a Formal DSR Policy
+#### **Action 2: Establish a Formal DSR Policy**
 
 A written policy should define the organisation's responsibilities and provide consistent instructions for handling requests.
 
@@ -1234,7 +1209,7 @@ The policy must include:
 
 A clear Responsibility Assignment Matrix (RACI) should be established.
 
-#### Action 3: Introduce Centralised Case Management
+#### **Action 3: Introduce Centralised Case Management**
 
 A centralised case-management solution will reduce the risk of requests being lost between departments.
 
@@ -1254,7 +1229,7 @@ The system should automatically record:
 
 Management should receive dashboards showing overdue requests, unresolved cases and approaching deadlines.
 
-#### Action 4: Strengthen Deletion Fulfilment
+#### **Action 4: Strengthen Deletion Fulfilment**
 
 A customer request should not be marked complete merely because a response email has been sent.
 
@@ -1272,7 +1247,7 @@ The process should cover:
 
 Where deletion is not legally required or is subject to a statutory exception, the reason must be documented and communicated appropriately.
 
-#### Action 5: Training and Independent Validation
+#### **Action 5: Training and Independent Validation**
 
 All relevant departments must understand their responsibilities.
 
@@ -1282,7 +1257,7 @@ Internal Audit should periodically test closed requests to confirm that the cont
 
 Monthly compliance reporting should be provided to the CCO and the Board's Audit or Risk Committee.
 
-### Measurement of Overall Success
+### **Measurement of Overall Success**
 
 The corrective action programme will be considered effective when:
 
@@ -1295,7 +1270,7 @@ The corrective action programme will be considered effective when:
 7. Monthly testing confirms sustained compliance.
 8. Internal Audit independently validates operating effectiveness.
 
-### Monitoring Legal Response Timeframes
+### **Monitoring Legal Response Timeframes**
 
 The statutory response periods must be applied according to the jurisdiction and request type.
 
@@ -1305,21 +1280,17 @@ Under GDPR Article 12(3), the normal response period is one month. A permitted e
 
 GlobalSync must not use an internal remediation deadline as a substitute for a statutory response deadline.
 
----
+## **4.2 TONE AT THE TOP – BOARD OPENING STATEMENT**
 
-## 4.2 TONE AT THE TOP – BOARD OPENING STATEMENT
-
-### Proposed Opening Statement for the Board Presentation
+### **Proposed Opening Statement for the Board Presentation**
 
 "Directors, GlobalSync's growth has outpaced the controls that should protect our customers, employees, investors and licence to operate. The matters before us are not administrative gaps: they expose the company to regulatory action, criminal investigation, litigation, operational disruption and a material threat to our European merger. I will lead a fact-based response that protects evidence, holds individuals accountable where misconduct is established, remedies failures at their root and gives regulators and our merger partner accurate information. Compliance is not a cost centre standing in the way of growth; it is the operating discipline that makes growth sustainable, protects enterprise value and earns the trust on which this company depends. I am asking the Board to set the tone, resource the remediation, insist on transparent reporting and make clear that no sales target, launch deadline or transaction is more important than lawful and ethical conduct."
 
----
+# **BONUS CHALLENGE: FUTURE-PROOFING GLOBALSYNC**
 
-# BONUS CHALLENGE: FUTURE-PROOFING GLOBALSYNC
+## **Recommended Investment: Continuous Compliance Monitoring and Auditing**
 
-## Recommended Investment: Continuous Compliance Monitoring and Auditing
-
-### 1. Introduction
+### **1. Introduction**
 
 GlobalSync's compliance crisis demonstrates that traditional compliance processes based on occasional manual reviews and periodic audits may not be sufficient for an organisation operating across multiple jurisdictions.
 
@@ -1327,13 +1298,13 @@ The four allegations reveal a common weakness: the organisation cannot consisten
 
 For this reason, the recommended emerging compliance investment is **Continuous Compliance Monitoring and Auditing**.
 
-### 2. What Is Continuous Compliance Monitoring?
+### **2. What Is Continuous Compliance Monitoring?**
 
 Continuous compliance monitoring uses automated tools, system logs, workflow events and control telemetry to identify potential compliance failures as they occur or before they develop into serious incidents.
 
 Instead of waiting for an annual audit or regulatory inquiry, organisations can monitor compliance activities continuously and identify exceptions earlier.
 
-### 3. How GlobalSync Can Apply It
+### **3. How GlobalSync Can Apply It**
 
 The proposed investment can support all four compliance areas.
 
@@ -1380,7 +1351,7 @@ The organisation can continuously monitor:
 - Approval overrides.
 - Missing control evidence.
 
-### 4. Strategic Benefits
+### **4. Strategic Benefits**
 
 Investing in continuous compliance monitoring will provide the following benefits:
 
@@ -1391,7 +1362,7 @@ Investing in continuous compliance monitoring will provide the following benefit
 5. **Improved customer confidence:** Consistent privacy control monitoring strengthens protection of customer information.
 6. **Better merger readiness:** GlobalSync can demonstrate that its compliance programme is supported by reliable monitoring and independent assurance.
 
-### 5. Implementation Considerations
+### **5. Implementation Considerations**
 
 The company should establish:
 
@@ -1406,15 +1377,13 @@ The company should establish:
 
 Automation must support, rather than replace, legal judgement, human investigation and independent audit.
 
-### Recommendation
+### **Recommendation**
 
 GlobalSync should prioritise investment in continuous compliance monitoring because it addresses the visibility and evidence weaknesses common to all four allegations.
 
 It will help the organisation move from a reactive compliance approach to a proactive, risk-based and measurable compliance programme.
 
----
-
-# 8. CONCLUSION AND STRATEGIC RECOMMENDATIONS
+# **8. CONCLUSION AND STRATEGIC RECOMMENDATIONS**
 
 The GlobalSync compliance crisis demonstrates how rapid organisational growth without corresponding investment in compliance governance can expose a company to serious legal, financial, operational and reputational consequences.
 
@@ -1432,7 +1401,7 @@ The confirmed finding that 40% of sampled deletion requests were not actioned de
 
 As Chief Compliance Officer, the priority is to move GlobalSync from a reactive compliance approach to a proactive and accountable compliance management programme.
 
-### Strategic Priorities for Management and the Board
+### **Strategic Priorities for Management and the Board**
 
 The following decisions are recommended:
 
@@ -1464,7 +1433,7 @@ The CCO should provide monthly progress reports to the Board or its Audit/Risk C
 
 The organisation should ensure that material compliance matters are accurately disclosed and that remediation is demonstrable during European merger due diligence.
 
-### Proposed Board Decisions
+### **Proposed Board Decisions**
 
 The Board is requested to:
 
@@ -1476,7 +1445,7 @@ The Board is requested to:
 6. Support direct escalation of significant compliance concerns to the Board.
 7. Require appropriate legal review before responding to the CNIL, DOJ and other regulators.
 
-### Final Position
+### **Final Position**
 
 Compliance is essential to the sustainability and credibility of GlobalSync.
 
@@ -1486,73 +1455,69 @@ The proposed remediation programme will not only address the immediate allegatio
 
 By investing in effective controls, clear accountability, independent assurance and continuous monitoring, GlobalSync can reduce regulatory exposure, protect enterprise value and rebuild the confidence required to move forward with its proposed European merger.
 
----
-
-# 9. REFERENCES
+# **9. REFERENCES**
 
 The following primary and authoritative materials support the legal and regulatory analysis. Online sources were checked for this assessment as at 2 December 2026.
 
-### California Privacy and Consumer Rights
+### **California Privacy and Consumer Rights**
 
-California Privacy Protection Agency. (2026). *California Consumer Privacy Act (CCPA) statute (effective January 1, 2026).*  
-https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf
+California Privacy Protection Agency. (2026). *California Consumer Privacy Act (CCPA) statute (effective January 1, 2026).*\
+[https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf](https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf?utm_source=chatgpt.com)
 
-California Privacy Protection Agency. (n.d.). *Frequently asked questions.*  
-https://cppa.ca.gov/faq
+California Privacy Protection Agency. (n.d.). *Frequently asked questions.*\
+[https://cppa.ca.gov/faq](https://cppa.ca.gov/faq?utm_source=chatgpt.com)
 
-California Department of Justice, Office of the Attorney General. (n.d.). *California Consumer Privacy Act (CCPA).*  
-https://www.oag.ca.gov/privacy/ccpa
+California Department of Justice, Office of the Attorney General. (n.d.). *California Consumer Privacy Act (CCPA).*\
+[https://www.oag.ca.gov/privacy/ccpa](https://www.oag.ca.gov/privacy/ccpa?utm_source=chatgpt.com)
 
-### European Data Protection and International Transfers
+### **European Data Protection and International Transfers**
 
-Court of Justice of the European Union. (2020, July 16). *Data protection: The Court of Justice invalidates Decision 2016/1250 on the adequacy of the protection provided by the EU-US Data Protection Shield (Press Release No. 91/20).*  
-https://curia.europa.eu/site/upload/docs/application/pdf/2020-07/cp200091en.pdf
+Court of Justice of the European Union. (2020, July 16). *Data protection: The Court of Justice invalidates Decision 2016/1250 on the adequacy of the protection provided by the EU-US Data Protection Shield (Press Release No. 91/20).*\
+[https://curia.europa.eu/site/upload/docs/application/pdf/2020-07/cp200091en.pdf](https://curia.europa.eu/site/upload/docs/application/pdf/2020-07/cp200091en.pdf?utm_source=chatgpt.com)
 
-Court of Justice of the European Union. (2025, September 3). *Data protection: The General Court dismisses an action for annulment of the new framework for the transfer of personal data between the European Union and the United States (Press Release No. 106/25).*  
-https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf
+Court of Justice of the European Union. (2025, September 3). *Data protection: The General Court dismisses an action for annulment of the new framework for the transfer of personal data between the European Union and the United States (Press Release No. 106/25).*\
+[https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf](https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf?utm_source=chatgpt.com)
 
-Court of Justice of the European Union. (2025). *Case C-703/25 P, Latombe v Commission.*  
-https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng
+Court of Justice of the European Union. (2025). *Case C-703/25 P, Latombe v Commission.*\
+[https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng](https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng?utm_source=chatgpt.com)
 
-European Commission. (2021). *Commission Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries.*  
-https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
+European Commission. (2021). *Commission Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries.*\
+[https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj?utm_source=chatgpt.com)
 
-European Commission. (2023). *Adequacy decision for the EU–US Data Privacy Framework.*  
-https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en
+European Commission. (2023). *Adequacy decision for the EU–US Data Privacy Framework.*\
+[https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en?utm_source=chatgpt.com)
 
-European Parliament and Council of the European Union. (2016). *Regulation (EU) 2016/679: General Data Protection Regulation.* Official Journal of the European Union.  
-https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
+European Parliament and Council of the European Union. (2016). *Regulation (EU) 2016/679: General Data Protection Regulation.* Official Journal of the European Union.\
+[https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng?utm_source=chatgpt.com)
 
-### Anti-Corruption and Corporate Governance
+### **Anti-Corruption and Corporate Governance**
 
-Organisation for Economic Co-operation and Development. (2022). *OECD responsible business conduct policy reviews: Brazil.*  
-https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-responsible-business-conduct-policy-reviews-brazil_486f5db8/19232c6a-en.pdf
+Organisation for Economic Co-operation and Development. (2022). *OECD responsible business conduct policy reviews: Brazil.*\
+[https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-responsible-business-conduct-policy-reviews-brazil_486f5db8/19232c6a-en.pdf](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-responsible-business-conduct-policy-reviews-brazil_486f5db8/19232c6a-en.pdf?utm_source=chatgpt.com)
 
-Presidência da República, Brazil. (2013). *Lei No. 12.846, de 1º de agosto de 2013 (Brazilian Clean Company Act).*  
-https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm
+Presidência da República, Brazil. (2013). *Lei No. 12.846, de 1º de agosto de 2013 (Brazilian Clean Company Act).*\
+[https://www.planalto.gov.br/ccivil_03/\_ato2011-2014/2013/lei/l12846.htm](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm?utm_source=chatgpt.com)
 
-U.S. Department of Justice. (2020). *A resource guide to the U.S. Foreign Corrupt Practices Act* (2nd ed.).  
-https://www.justice.gov/criminal-fraud/fcpa-resource-guide
+U.S. Department of Justice. (2020). *A resource guide to the U.S. Foreign Corrupt Practices Act* (2nd ed.).\
+[https://www.justice.gov/criminal-fraud/fcpa-resource-guide](https://www.justice.gov/criminal-fraud/fcpa-resource-guide?utm_source=chatgpt.com)
 
-U.S. Department of Justice. (n.d.). *Foreign Corrupt Practices Act Unit: An overview.*  
-https://www.justice.gov/criminal-fraud/foreign-corrupt-practices-act
+U.S. Department of Justice. (n.d.). *Foreign Corrupt Practices Act Unit: An overview.*\
+[https://www.justice.gov/criminal-fraud/foreign-corrupt-practices-act](https://www.justice.gov/criminal-fraud/foreign-corrupt-practices-act?utm_source=chatgpt.com)
 
-U.S. Department of Justice. (2023). *Justice Manual § 9-28.000: Principles of federal prosecution of business organizations.*  
-https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations
+U.S. Department of Justice. (2023). *Justice Manual § 9-28.000: Principles of federal prosecution of business organizations.*\
+[https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations](https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations?utm_source=chatgpt.com)
 
-### Financial Reporting and Internal Controls
+### **Financial Reporting and Internal Controls**
 
-U.S. Congress. (2002). *Sarbanes-Oxley Act of 2002, Public Law 107-204.*  
-https://www.govinfo.gov/content/pkg/COMPS-1883/pdf/COMPS-1883.pdf
+U.S. Congress. (2002). *Sarbanes-Oxley Act of 2002, Public Law 107-204.*\
+[https://www.govinfo.gov/content/pkg/COMPS-1883/pdf/COMPS-1883.pdf](https://www.govinfo.gov/content/pkg/COMPS-1883/pdf/COMPS-1883.pdf?utm_source=chatgpt.com)
 
-U.S. Securities and Exchange Commission. (2007, May 23). *SEC approves new guidance for compliance with Section 404 of Sarbanes-Oxley.*  
-https://www.sec.gov/newsroom/press-releases/2007-101-sec-approves-new-guidance-compliance-section-404-sarbanes-oxley
+U.S. Securities and Exchange Commission. (2007, May 23). *SEC approves new guidance for compliance with Section 404 of Sarbanes-Oxley.*\
+[https://www.sec.gov/newsroom/press-releases/2007-101-sec-approves-new-guidance-compliance-section-404-sarbanes-oxley](https://www.sec.gov/newsroom/press-releases/2007-101-sec-approves-new-guidance-compliance-section-404-sarbanes-oxley?utm_source=chatgpt.com)
 
 Committee of Sponsoring Organizations of the Treadway Commission (COSO). (2013). *Internal Control – Integrated Framework.*
 
----
-
-# 10. AI USAGE DECLARATION
+# **10. AI USAGE DECLARATION**
 
 Artificial intelligence tools were used as supporting resources during the preparation of this assessment.
 
@@ -1574,11 +1539,9 @@ The author remains responsible for reviewing the final submission, understanding
 
 **Declaration:** AI assistance was used transparently in developing and refining this academic GRC assessment.
 
----
-
 **END OF REPORT**
 
-**Course:** GRC104 – Governance, Risk and Compliance  
-**Case Study:** GlobalSync Inc. Compliance Crisis  
-**Prepared From:** Chief Compliance Officer Perspective  
+**Course:** GRC104 – Governance, Risk and Compliance\
+**Case Study:** GlobalSync Inc. Compliance Crisis\
+**Prepared From:** Chief Compliance Officer Perspective\
 **Report Date:** 2 December 2026
