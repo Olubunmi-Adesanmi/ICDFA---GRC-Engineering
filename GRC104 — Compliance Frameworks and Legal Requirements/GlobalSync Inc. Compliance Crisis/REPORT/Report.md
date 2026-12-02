@@ -1,26 +1,19 @@
 
 
-The complete assessment is available in the deliverables folder.
-
-- [Download the Word Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.docx)
-- [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
-
   # **GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT**
 
-## **Comprehensive Governance, Risk, Compliance and Internal Audit Report**
 
-**Course:** GRC104 – Governance, Risk and Compliance\
+**Course: GRC 104 - Compliance Frameworks and Legal Requirements
+\
 **Case Study:** The GlobalSync Inc. Compliance Crisis\
 **Prepared By:** Chief Compliance Officer (Scenario Role)\
 **Organisation:** GlobalSync Inc.\
 **Headquarters:** California, United States\
-**Assessment Date:** 2 December 2026\
+**Assessment Date:** 1 December 2026\
 **Report Classification:** Confidential – Academic Case Study\
 **Report Status:** Final Assessment
 
 The complete assessment is available in the deliverables folder.
-
-- [Download the Word Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.docx)
 - [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
 
 # **TABLE OF CONTENTS**
@@ -1542,11 +1535,8 @@ AI-generated material was treated as a supporting resource rather than a substit
 
 The author remains responsible for reviewing the final submission, understanding the analysis, verifying the applicability of the cited requirements and ensuring compliance with the institution's academic integrity and AI-use requirements.
 
-**Declaration:** AI assistance was used transparently in developing and refining this academic GRC assessment.
-
-**END OF REPORT**
 
 **Course:** GRC104 – Governance, Risk and Compliance\
 **Case Study:** GlobalSync Inc. Compliance Crisis\
-**Prepared From:** Chief Compliance Officer Perspective\
-**Report Date:** 2 December 2026
+**Student Name:** Olubunmi Adesanmi
+**Registration Number:** C11/26/CGRCE/17550
