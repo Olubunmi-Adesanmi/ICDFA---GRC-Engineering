@@ -1,14 +1,16 @@
 # GlobalSync Inc. – Compliance Crisis Assessment
 
-### GRC104 | Governance, Risk and Compliance Engineering
+### GRC104 | Compliance Frameworks and Legal Requirements
 
-**Project Type:** Compliance Risk Assessment, Internal Audit and Regulatory Compliance Case Study  
+
+**Student name:** Olubunmi Adesanmi
+**Registration Number:**c11/26/CGRCE/17550
 **Role:** Chief Compliance Officer (CCO)  
-**Industry:** Multinational Technology / Cloud Computing  
+**Industry:** Multinational Technology / Cloud Computing 
+**Organization:** GlobalSync Inc
 **Headquarters:** California, United States  
 **Operational Regions:** United States, European Union and Brazil  
-**Assessment Date:** 2 December 2026  
-**Status:** Completed
+**Assessment Date:** 1 December 2026  
 
 ---
 
