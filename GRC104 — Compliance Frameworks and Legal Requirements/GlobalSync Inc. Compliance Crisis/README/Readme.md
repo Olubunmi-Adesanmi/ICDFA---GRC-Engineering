@@ -4,12 +4,19 @@
 
 
 **Student name:** Olubunmi Adesanmi
+
 **Registration Number:**c11/26/CGRCE/17550
-**Role:** Chief Compliance Officer (CCO)  
+
+**Role:** Chief Compliance Officer (CCO) 
+
 **Industry:** Multinational Technology / Cloud Computing 
-**Organization:** GlobalSync Inc
-**Headquarters:** California, United States  
-**Operational Regions:** United States, European Union and Brazil  
+
+**Organization:** GlobalSync Inc.
+
+**Headquarters:** California, United States
+
+**Operational Regions:** United States, European Union and Brazil
+
 **Assessment Date:** 1 December 2026  
 
 ---
