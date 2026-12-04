@@ -1,4 +1,4 @@
-# GlobalSync Inc. – Compliance Crisis Assessment
+# GlobalSync Inc. – Compliance Crisis Assessment Report
 
 ### GRC104 | Compliance Frameworks and Legal Requirements
 
@@ -308,6 +308,4 @@ GlobalSync-Compliance-Crisis/
 │   └── Project overview, methodology and key findings.
 │
 └── report.md
-    └── Full compliance assessment, risk matrix,
-        audit procedures, legal analysis, CAP,
-        Board statement, references and AI declaration.
+    └── Full compliance assessment report and the deliverable in document 
