@@ -1,10 +1,15 @@
 
 
-  # **GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT**
+  # **GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT REPORT**
 
-
+ 
 **Course:** GRC 104 - Compliance Frameworks and Legal Requirements
-\
+
+**Student Name:** Olubunmi Adesanmi
+
+**Registration Number:** C11/26/CGRCE/17550
+
+
 **Case Study:** The GlobalSync Inc. Compliance Crisis\
 **Prepared By:** Chief Compliance Officer (Scenario Role)\
 **Organisation:** GlobalSync Inc.\
@@ -12,8 +17,6 @@
 **Assessment Date:** 1 December 2026\
 **Report Classification:** Confidential – Academic Case Study\
 
-The complete assessment is available in the deliverables folder.
-- [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
 
 # **TABLE OF CONTENTS**
 
@@ -1514,13 +1517,4 @@ U.S. Securities and Exchange Commission. (2007, May 23). *SEC approves new guida
 
 Committee of Sponsoring Organizations of the Treadway Commission (COSO). (2013). *Internal Control – Integrated Framework.*
 
-# **10. AI USAGE DECLARATION**
 
-
-
-
-
-**Course:** GRC104 – Governance, Risk and Compliance\
-**Case Study:** GlobalSync Inc. Compliance Crisis\
-**Student Name:** Olubunmi Adesanmi
-**Registration Number:** C11/26/CGRCE/17550
