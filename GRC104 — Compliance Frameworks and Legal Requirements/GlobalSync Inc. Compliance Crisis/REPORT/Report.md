@@ -3,7 +3,7 @@
   # **GLOBALSYNC INC. – COMPLIANCE CRISIS ASSESSMENT**
 
 
-**Course: GRC 104 - Compliance Frameworks and Legal Requirements
+**Course:** GRC 104 - Compliance Frameworks and Legal Requirements
 \
 **Case Study:** The GlobalSync Inc. Compliance Crisis\
 **Prepared By:** Chief Compliance Officer (Scenario Role)\
@@ -11,7 +11,6 @@
 **Headquarters:** California, United States\
 **Assessment Date:** 1 December 2026\
 **Report Classification:** Confidential – Academic Case Study\
-**Report Status:** Final Assessment
 
 The complete assessment is available in the deliverables folder.
 - [View the PDF Assessment](deliverables/GlobalSync_Compliance_Crisis_Assessment.pdf)
@@ -1517,23 +1516,8 @@ Committee of Sponsoring Organizations of the Treadway Commission (COSO). (2013).
 
 # **10. AI USAGE DECLARATION**
 
-Artificial intelligence tools were used as supporting resources during the preparation of this assessment.
 
-AI assistance was used to support:
 
-- Organisation and structuring of the report.
-- Development and presentation of the 5 × 5 risk assessment.
-- Explanation of relevant compliance and regulatory concepts.
-- Structuring of the compliance audit procedures.
-- Drafting and refinement of the formal audit finding.
-- Development of the Corrective Action Plan.
-- Improvement of the report's clarity, consistency and professional presentation.
-
-Legal and regulatory discussions were supported by references to primary legislation, official regulatory guidance and authoritative publications.
-
-AI-generated material was treated as a supporting resource rather than a substitute for independent research, critical evaluation or professional judgement.
-
-The author remains responsible for reviewing the final submission, understanding the analysis, verifying the applicability of the cited requirements and ensuring compliance with the institution's academic integrity and AI-use requirements.
 
 
 **Course:** GRC104 – Governance, Risk and Compliance\
